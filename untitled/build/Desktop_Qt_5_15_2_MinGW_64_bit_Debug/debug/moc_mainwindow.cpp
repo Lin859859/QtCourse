@@ -21,79 +21,9 @@
 QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
-struct qt_meta_stringdata_LineNumberArea_t {
-    QByteArrayData data[1];
-    char stringdata0[15];
-};
-#define QT_MOC_LITERAL(idx, ofs, len) \
-    Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
-    qptrdiff(offsetof(qt_meta_stringdata_LineNumberArea_t, stringdata0) + ofs \
-        - idx * sizeof(QByteArrayData)) \
-    )
-static const qt_meta_stringdata_LineNumberArea_t qt_meta_stringdata_LineNumberArea = {
-    {
-QT_MOC_LITERAL(0, 0, 14) // "LineNumberArea"
-
-    },
-    "LineNumberArea"
-};
-#undef QT_MOC_LITERAL
-
-static const uint qt_meta_data_LineNumberArea[] = {
-
- // content:
-       8,       // revision
-       0,       // classname
-       0,    0, // classinfo
-       0,    0, // methods
-       0,    0, // properties
-       0,    0, // enums/sets
-       0,    0, // constructors
-       0,       // flags
-       0,       // signalCount
-
-       0        // eod
-};
-
-void LineNumberArea::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
-{
-    Q_UNUSED(_o);
-    Q_UNUSED(_id);
-    Q_UNUSED(_c);
-    Q_UNUSED(_a);
-}
-
-QT_INIT_METAOBJECT const QMetaObject LineNumberArea::staticMetaObject = { {
-    QMetaObject::SuperData::link<QWidget::staticMetaObject>(),
-    qt_meta_stringdata_LineNumberArea.data,
-    qt_meta_data_LineNumberArea,
-    qt_static_metacall,
-    nullptr,
-    nullptr
-} };
-
-
-const QMetaObject *LineNumberArea::metaObject() const
-{
-    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
-}
-
-void *LineNumberArea::qt_metacast(const char *_clname)
-{
-    if (!_clname) return nullptr;
-    if (!strcmp(_clname, qt_meta_stringdata_LineNumberArea.stringdata0))
-        return static_cast<void*>(this);
-    return QWidget::qt_metacast(_clname);
-}
-
-int LineNumberArea::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
-{
-    _id = QWidget::qt_metacall(_c, _id, _a);
-    return _id;
-}
 struct qt_meta_stringdata_MainWindow_t {
-    QByteArrayData data[26];
-    char stringdata0[602];
+    QByteArrayData data[27];
+    char stringdata0[596];
 };
 #define QT_MOC_LITERAL(idx, ofs, len) \
     Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
@@ -103,37 +33,38 @@ struct qt_meta_stringdata_MainWindow_t {
 static const qt_meta_stringdata_MainWindow_t qt_meta_stringdata_MainWindow = {
     {
 QT_MOC_LITERAL(0, 0, 10), // "MainWindow"
-QT_MOC_LITERAL(1, 11, 21), // "on_action_F_triggered"
-QT_MOC_LITERAL(2, 33, 0), // ""
-QT_MOC_LITERAL(3, 34, 21), // "on_action_R_triggered"
-QT_MOC_LITERAL(4, 56, 23), // "on_actionWrap_triggered"
-QT_MOC_LITERAL(5, 80, 26), // "on_actionLineNum_triggered"
-QT_MOC_LITERAL(6, 107, 26), // "on_actionToolBar_triggered"
-QT_MOC_LITERAL(7, 134, 28), // "on_actionStatusBar_triggered"
-QT_MOC_LITERAL(8, 163, 22), // "on_actionNew_triggered"
-QT_MOC_LITERAL(9, 186, 23), // "on_actionOpen_triggered"
-QT_MOC_LITERAL(10, 210, 23), // "on_actionSave_triggered"
-QT_MOC_LITERAL(11, 234, 25), // "on_actionSaveAs_triggered"
-QT_MOC_LITERAL(12, 260, 21), // "on_action_X_triggered"
-QT_MOC_LITERAL(13, 282, 23), // "on_actionUndo_triggered"
-QT_MOC_LITERAL(14, 306, 23), // "on_actionRedo_triggered"
-QT_MOC_LITERAL(15, 330, 22), // "on_actionCut_triggered"
-QT_MOC_LITERAL(16, 353, 23), // "on_actionCopy_triggered"
-QT_MOC_LITERAL(17, 377, 24), // "on_actionPaste_triggered"
-QT_MOC_LITERAL(18, 402, 28), // "on_actionSelectAll_triggered"
-QT_MOC_LITERAL(19, 431, 23), // "on_actionFont_triggered"
-QT_MOC_LITERAL(20, 455, 28), // "on_actionFontColor_triggered"
-QT_MOC_LITERAL(21, 484, 26), // "on_actionBgColor_triggered"
-QT_MOC_LITERAL(22, 511, 25), // "on_actionEditBg_triggered"
-QT_MOC_LITERAL(23, 537, 24), // "on_actionAbout_triggered"
-QT_MOC_LITERAL(24, 562, 21), // "updateLineNumberWidth"
-QT_MOC_LITERAL(25, 584, 17) // "updateLineNumbers"
+QT_MOC_LITERAL(1, 11, 16), // "onToolBarToggled"
+QT_MOC_LITERAL(2, 28, 0), // ""
+QT_MOC_LITERAL(3, 29, 7), // "checked"
+QT_MOC_LITERAL(4, 37, 18), // "onStatusBarToggled"
+QT_MOC_LITERAL(5, 56, 16), // "updateStatusInfo"
+QT_MOC_LITERAL(6, 73, 23), // "on_actionWrap_triggered"
+QT_MOC_LITERAL(7, 97, 21), // "on_action_F_triggered"
+QT_MOC_LITERAL(8, 119, 21), // "on_action_R_triggered"
+QT_MOC_LITERAL(9, 141, 26), // "on_actionToolBar_triggered"
+QT_MOC_LITERAL(10, 168, 28), // "on_actionStatusBar_triggered"
+QT_MOC_LITERAL(11, 197, 22), // "on_actionNew_triggered"
+QT_MOC_LITERAL(12, 220, 23), // "on_actionOpen_triggered"
+QT_MOC_LITERAL(13, 244, 23), // "on_actionSave_triggered"
+QT_MOC_LITERAL(14, 268, 25), // "on_actionSaveAs_triggered"
+QT_MOC_LITERAL(15, 294, 21), // "on_action_X_triggered"
+QT_MOC_LITERAL(16, 316, 23), // "on_actionUndo_triggered"
+QT_MOC_LITERAL(17, 340, 23), // "on_actionRedo_triggered"
+QT_MOC_LITERAL(18, 364, 22), // "on_actionCut_triggered"
+QT_MOC_LITERAL(19, 387, 23), // "on_actionCopy_triggered"
+QT_MOC_LITERAL(20, 411, 24), // "on_actionPaste_triggered"
+QT_MOC_LITERAL(21, 436, 28), // "on_actionSelectAll_triggered"
+QT_MOC_LITERAL(22, 465, 23), // "on_actionFont_triggered"
+QT_MOC_LITERAL(23, 489, 28), // "on_actionFontColor_triggered"
+QT_MOC_LITERAL(24, 518, 26), // "on_actionBgColor_triggered"
+QT_MOC_LITERAL(25, 545, 25), // "on_actionEditBg_triggered"
+QT_MOC_LITERAL(26, 571, 24) // "on_actionAbout_triggered"
 
     },
-    "MainWindow\0on_action_F_triggered\0\0"
-    "on_action_R_triggered\0on_actionWrap_triggered\0"
-    "on_actionLineNum_triggered\0"
-    "on_actionToolBar_triggered\0"
+    "MainWindow\0onToolBarToggled\0\0checked\0"
+    "onStatusBarToggled\0updateStatusInfo\0"
+    "on_actionWrap_triggered\0on_action_F_triggered\0"
+    "on_action_R_triggered\0on_actionToolBar_triggered\0"
     "on_actionStatusBar_triggered\0"
     "on_actionNew_triggered\0on_actionOpen_triggered\0"
     "on_actionSave_triggered\0"
@@ -147,8 +78,7 @@ QT_MOC_LITERAL(25, 584, 17) // "updateLineNumbers"
     "on_actionFontColor_triggered\0"
     "on_actionBgColor_triggered\0"
     "on_actionEditBg_triggered\0"
-    "on_actionAbout_triggered\0updateLineNumberWidth\0"
-    "updateLineNumbers"
+    "on_actionAbout_triggered"
 };
 #undef QT_MOC_LITERAL
 
@@ -166,34 +96,34 @@ static const uint qt_meta_data_MainWindow[] = {
        0,       // signalCount
 
  // slots: name, argc, parameters, tag, flags
-       1,    0,  134,    2, 0x08 /* Private */,
-       3,    0,  135,    2, 0x08 /* Private */,
-       4,    0,  136,    2, 0x08 /* Private */,
-       5,    0,  137,    2, 0x08 /* Private */,
-       6,    0,  138,    2, 0x08 /* Private */,
-       7,    0,  139,    2, 0x08 /* Private */,
-       8,    0,  140,    2, 0x08 /* Private */,
-       9,    0,  141,    2, 0x08 /* Private */,
-      10,    0,  142,    2, 0x08 /* Private */,
-      11,    0,  143,    2, 0x08 /* Private */,
-      12,    0,  144,    2, 0x08 /* Private */,
-      13,    0,  145,    2, 0x08 /* Private */,
-      14,    0,  146,    2, 0x08 /* Private */,
-      15,    0,  147,    2, 0x08 /* Private */,
-      16,    0,  148,    2, 0x08 /* Private */,
-      17,    0,  149,    2, 0x08 /* Private */,
-      18,    0,  150,    2, 0x08 /* Private */,
-      19,    0,  151,    2, 0x08 /* Private */,
-      20,    0,  152,    2, 0x08 /* Private */,
-      21,    0,  153,    2, 0x08 /* Private */,
-      22,    0,  154,    2, 0x08 /* Private */,
-      23,    0,  155,    2, 0x08 /* Private */,
-      24,    0,  156,    2, 0x08 /* Private */,
-      25,    0,  157,    2, 0x08 /* Private */,
+       1,    1,  134,    2, 0x08 /* Private */,
+       4,    1,  137,    2, 0x08 /* Private */,
+       5,    0,  140,    2, 0x08 /* Private */,
+       6,    0,  141,    2, 0x08 /* Private */,
+       7,    0,  142,    2, 0x08 /* Private */,
+       8,    0,  143,    2, 0x08 /* Private */,
+       9,    0,  144,    2, 0x08 /* Private */,
+      10,    0,  145,    2, 0x08 /* Private */,
+      11,    0,  146,    2, 0x08 /* Private */,
+      12,    0,  147,    2, 0x08 /* Private */,
+      13,    0,  148,    2, 0x08 /* Private */,
+      14,    0,  149,    2, 0x08 /* Private */,
+      15,    0,  150,    2, 0x08 /* Private */,
+      16,    0,  151,    2, 0x08 /* Private */,
+      17,    0,  152,    2, 0x08 /* Private */,
+      18,    0,  153,    2, 0x08 /* Private */,
+      19,    0,  154,    2, 0x08 /* Private */,
+      20,    0,  155,    2, 0x08 /* Private */,
+      21,    0,  156,    2, 0x08 /* Private */,
+      22,    0,  157,    2, 0x08 /* Private */,
+      23,    0,  158,    2, 0x08 /* Private */,
+      24,    0,  159,    2, 0x08 /* Private */,
+      25,    0,  160,    2, 0x08 /* Private */,
+      26,    0,  161,    2, 0x08 /* Private */,
 
  // slots: parameters
-    QMetaType::Void,
-    QMetaType::Void,
+    QMetaType::Void, QMetaType::Bool,    3,
+    QMetaType::Void, QMetaType::Bool,    3,
     QMetaType::Void,
     QMetaType::Void,
     QMetaType::Void,
@@ -226,34 +156,33 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         auto *_t = static_cast<MainWindow *>(_o);
         Q_UNUSED(_t)
         switch (_id) {
-        case 0: _t->on_action_F_triggered(); break;
-        case 1: _t->on_action_R_triggered(); break;
-        case 2: _t->on_actionWrap_triggered(); break;
-        case 3: _t->on_actionLineNum_triggered(); break;
-        case 4: _t->on_actionToolBar_triggered(); break;
-        case 5: _t->on_actionStatusBar_triggered(); break;
-        case 6: _t->on_actionNew_triggered(); break;
-        case 7: _t->on_actionOpen_triggered(); break;
-        case 8: _t->on_actionSave_triggered(); break;
-        case 9: _t->on_actionSaveAs_triggered(); break;
-        case 10: _t->on_action_X_triggered(); break;
-        case 11: _t->on_actionUndo_triggered(); break;
-        case 12: _t->on_actionRedo_triggered(); break;
-        case 13: _t->on_actionCut_triggered(); break;
-        case 14: _t->on_actionCopy_triggered(); break;
-        case 15: _t->on_actionPaste_triggered(); break;
-        case 16: _t->on_actionSelectAll_triggered(); break;
-        case 17: _t->on_actionFont_triggered(); break;
-        case 18: _t->on_actionFontColor_triggered(); break;
-        case 19: _t->on_actionBgColor_triggered(); break;
-        case 20: _t->on_actionEditBg_triggered(); break;
-        case 21: _t->on_actionAbout_triggered(); break;
-        case 22: _t->updateLineNumberWidth(); break;
-        case 23: _t->updateLineNumbers(); break;
+        case 0: _t->onToolBarToggled((*reinterpret_cast< bool(*)>(_a[1]))); break;
+        case 1: _t->onStatusBarToggled((*reinterpret_cast< bool(*)>(_a[1]))); break;
+        case 2: _t->updateStatusInfo(); break;
+        case 3: _t->on_actionWrap_triggered(); break;
+        case 4: _t->on_action_F_triggered(); break;
+        case 5: _t->on_action_R_triggered(); break;
+        case 6: _t->on_actionToolBar_triggered(); break;
+        case 7: _t->on_actionStatusBar_triggered(); break;
+        case 8: _t->on_actionNew_triggered(); break;
+        case 9: _t->on_actionOpen_triggered(); break;
+        case 10: _t->on_actionSave_triggered(); break;
+        case 11: _t->on_actionSaveAs_triggered(); break;
+        case 12: _t->on_action_X_triggered(); break;
+        case 13: _t->on_actionUndo_triggered(); break;
+        case 14: _t->on_actionRedo_triggered(); break;
+        case 15: _t->on_actionCut_triggered(); break;
+        case 16: _t->on_actionCopy_triggered(); break;
+        case 17: _t->on_actionPaste_triggered(); break;
+        case 18: _t->on_actionSelectAll_triggered(); break;
+        case 19: _t->on_actionFont_triggered(); break;
+        case 20: _t->on_actionFontColor_triggered(); break;
+        case 21: _t->on_actionBgColor_triggered(); break;
+        case 22: _t->on_actionEditBg_triggered(); break;
+        case 23: _t->on_actionAbout_triggered(); break;
         default: ;
         }
     }
-    Q_UNUSED(_a);
 }
 
 QT_INIT_METAOBJECT const QMetaObject MainWindow::staticMetaObject = { {

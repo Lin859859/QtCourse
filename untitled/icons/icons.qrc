@@ -16,5 +16,7 @@
         <file>build.png</file>
         <file>dibugongjulan.png</file>
         <file>lingcunwei.png</file>
+        <file>notebook.png</file>
+        <file>note.png</file>
     </qresource>
 </RCC>

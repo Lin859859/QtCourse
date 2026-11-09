@@ -15,11 +15,11 @@
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QMenu>
 #include <QtWidgets/QMenuBar>
-#include <QtWidgets/QPlainTextEdit>
 #include <QtWidgets/QStatusBar>
 #include <QtWidgets/QToolBar>
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
+#include <codeeditor.h>
 
 QT_BEGIN_NAMESPACE
 
@@ -50,7 +50,7 @@ public:
     QAction *action_R;
     QWidget *centralwidget;
     QVBoxLayout *verticalLayout;
-    QPlainTextEdit *plainTextEdit;
+    CodeEditor *plainTextEdit;
     QMenuBar *menubar;
     QMenu *menu_F;
     QMenu *menu_E;
@@ -186,7 +186,7 @@ public:
         verticalLayout = new QVBoxLayout(centralwidget);
         verticalLayout->setObjectName(QString::fromUtf8("verticalLayout"));
         verticalLayout->setContentsMargins(8, 8, 8, 8);
-        plainTextEdit = new QPlainTextEdit(centralwidget);
+        plainTextEdit = new CodeEditor(centralwidget);
         plainTextEdit->setObjectName(QString::fromUtf8("plainTextEdit"));
 
         verticalLayout->addWidget(plainTextEdit);
