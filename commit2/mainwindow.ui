@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>860</width>
+    <height>640</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <property name="font">
+       <font><pointsize>19</pointsize></font>
+      </property>
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+
+      <!-- 登录页 -->
+      <widget class="QWidget" name="page_1">
+       <layout class="QVBoxLayout" name="verticalLayout_1">
+        <item>
+         <spacer name="verticalSpacer_3">
+          <property name="orientation"><enum>Qt::Vertical</enum></property>
+          <property name="sizeHint" stdset="0"><size><width>20</width><height>60</height></size></property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="label_3">
+          <property name="font"><font><pointsize>24</pointsize></font></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+          <property name="text"><string>欢迎使用诊疗测试系统</string></property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QGridLayout" name="gridLayout_1">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label">
+            <property name="text"><string>用户名：</string></property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="leUser"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_2">
+            <property name="text"><string>密码：</string></property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="lePwd">
+            <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_1">
+          <item>
+           <spacer name="horizontalSpacer_6">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnReg">
+            <property name="text"><string>注册</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnLogin">
+            <property name="text"><string>登录</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_7">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="verticalSpacer_4">
+          <property name="orientation"><enum>Qt::Vertical</enum></property>
+          <property name="sizeHint" stdset="0"><size><width>20</width><height>60</height></size></property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+
+      <!-- 欢迎主页 -->
+      <widget class="QWidget" name="page_2">
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <item>
+         <layout class="QHBoxLayout" name="topBar_2">
+          <item>
+           <widget class="QPushButton" name="btnBackHome">
+            <property name="text"><string>返回</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="spacerTitle_2">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelHomeTitle">
+            <property name="font"><font><pointsize>19</pointsize></font></property>
+            <property name="alignment"><set>Qt::AlignCenter</set></property>
+            <property name="text"><string>欢迎</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="spacerExit_2">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnExitHome">
+            <property name="text"><string>退出</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="verticalSpacer">
+          <property name="orientation"><enum>Qt::Vertical</enum></property>
+          <property name="sizeHint" stdset="0"><size><width>20</width><height>120</height></size></property>
+         </spacer>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <spacer name="horizontalSpacer">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnDept">
+            <property name="minimumSize"><size><width>170</width><height>120</height></size></property>
+            <property name="maximumSize"><size><width>170</width><height>120</height></size></property>
+            <property name="font"><font><pointsize>21</pointsize></font></property>
+            <property name="text"><string>科室管理</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_2">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnDoc">
+            <property name="minimumSize"><size><width>170</width><height>120</height></size></property>
+            <property name="maximumSize"><size><width>170</width><height>120</height></size></property>
+            <property name="font"><font><pointsize>21</pointsize></font></property>
+            <property name="text"><string>医生管理</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_3">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnPat">
+            <property name="minimumSize"><size><width>170</width><height>120</height></size></property>
+            <property name="maximumSize"><size><width>170</width><height>120</height></size></property>
+            <property name="font"><font><pointsize>21</pointsize></font></property>
+            <property name="text"><string>患者管理</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_4">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="verticalSpacer_2">
+          <property name="orientation"><enum>Qt::Vertical</enum></property>
+          <property name="sizeHint" stdset="0"><size><width>20</width><height>120</height></size></property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="labelDeveloper">
+          <property name="font"><font><pointsize>17</pointsize></font></property>
+          <property name="alignment"><set>Qt::AlignCenter</set></property>
+          <property name="text"><string>开发者：林泳恩  学号：2024414290219  24软件工程2班</string></property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+
+      <!-- 患者列表 -->
+      <widget class="QWidget" name="page_3">
+       <layout class="QVBoxLayout" name="verticalLayout_3">
+        <item>
+         <layout class="QHBoxLayout" name="topBar_3">
+          <item>
+           <widget class="QPushButton" name="btnBackPat">
+            <property name="text"><string>返回</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="spacerTitle_3">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="labelPatTitle">
+            <property name="font"><font><pointsize>19</pointsize></font></property>
+            <property name="alignment"><set>Qt::AlignCenter</set></property>
+            <property name="text"><string>患者管理</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="spacerExit_3">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnExitPat">
+            <property name="text"><string>退出</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_3">
+          <item>
+           <widget class="QLineEdit" name="leSearch"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSearch">
+            <property name="text"><string>查找</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnAdd">
+            <property name="text"><string>添加</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnDel">
+            <property name="text"><string>删除</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnEdit">
+            <property name="text"><string>修改</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableView" name="tablePatient"/>
+        </item>
+       </layout>
+      </widget>
+
+      <!-- 编辑患者信息 -->
+      <widget class="QWidget" name="page_4">
+       <layout class="QVBoxLayout" name="verticalLayout_4">
+        <item>
+         <layout class="QHBoxLayout" name="topBar_4">
+          <item>
+           <widget class="QPushButton" name="btnBackEdit">
+            <property name="text"><string>返回</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="spacerTitle_4">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_13">
+            <property name="font"><font><pointsize>19</pointsize></font></property>
+            <property name="alignment"><set>Qt::AlignCenter</set></property>
+            <property name="text"><string>编辑患者信息</string></property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="spacerExit_4">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnExitEdit">
+            <property name="text"><string>退出</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QGridLayout" name="gridLayout_2">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_5">
+            <property name="text"><string>ID</string></property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="leId"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_6">
+            <property name="text"><string>姓名</string></property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="leName"/>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_7">
+            <property name="text"><string>身份证</string></property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QLineEdit" name="leIdCard"/>
+          </item>
+          <item row="3" column="0">
+           <widget class="QLabel" name="label_8">
+            <property name="text"><string>性别</string></property>
+           </widget>
+          </item>
+          <item row="3" column="1">
+           <widget class="QComboBox" name="comboGender">
+            <item>
+             <property name="text"><string>男</string></property>
+            </item>
+            <item>
+             <property name="text"><string>女</string></property>
+            </item>
+           </widget>
+          </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_9">
+            <property name="text"><string>出生日期</string></property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <widget class="QDateEdit" name="dateBirth">
+            <property name="date">
+             <date>2000-01-01</date>
+            </property>
+            <property name="displayFormat">
+             <string>yyyy-MM-dd</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_10">
+            <property name="text"><string>身高(cm)</string></property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <widget class="QDoubleSpinBox" name="spinHeight">
+            <property name="minimum"><double>50.000000000</double></property>
+            <property name="maximum"><double>230.000000000</double></property>
+            <property name="singleStep"><double>1.000000000</double></property>
+            <property name="value"><double>170.000000000</double></property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_11">
+            <property name="text"><string>体重(kg)</string></property>
+           </widget>
+          </item>
+          <item row="6" column="1">
+           <widget class="QDoubleSpinBox" name="spinWeight">
+            <property name="minimum"><double>20.000000000</double></property>
+            <property name="maximum"><double>200.000000000</double></property>
+            <property name="singleStep"><double>1.000000000</double></property>
+            <property name="value"><double>60.000000000</double></property>
+           </widget>
+          </item>
+          <item row="7" column="0">
+           <widget class="QLabel" name="label_12">
+            <property name="text"><string>手机号</string></property>
+           </widget>
+          </item>
+          <item row="7" column="1">
+           <widget class="QLineEdit" name="lePhone"/>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_4">
+          <item>
+           <spacer name="horizontalSpacer_5">
+            <property name="orientation"><enum>Qt::Horizontal</enum></property>
+            <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnSave">
+            <property name="text"><string>保存</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btnCancel">
+            <property name="text"><string>取消</string></property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect><x>0</x><y>0</y><width>860</width><height>22</height></rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
