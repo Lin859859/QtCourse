@@ -1,0 +1,192 @@
+[17:14:53] 服务器界面已就绪，等待启动…日志同步写入 server.log
+[17:14:55] 服务器已启动，监听端口 8888（0.0.0.0）
+[17:14:57] 新用户连接上了：::ffff:127.0.0.1:57003（工作线程 id=0x9e0）
+[17:14:57] 用户「linye」登录
+[17:15:10] 「linye」说：123
+[17:16:05] 「linye」说：你好
+[17:17:09] 用户主动退出：linye
+[17:17:09] 客户端 0x9e0 报文异常，已忽略：网络错误：The remote host closed the connection
+[17:17:09] 客户端断开（::ffff:127.0.0.1:57003）（linye）
+[17:17:09] 当前在线 0 人
+[17:17:16] 新用户连接上了：::ffff:127.0.0.1:57207（工作线程 id=0xa94）
+[17:17:16] 用户「linye」登录
+[17:18:11] 用户主动退出：linye
+[17:18:11] 客户端 0xa94 报文异常，已忽略：网络错误：The remote host closed the connection
+[17:18:11] 客户端断开（::ffff:127.0.0.1:57207）（linye）
+[17:18:11] 当前在线 0 人
+[17:18:20] 新用户连接上了：::ffff:127.0.0.1:57276（工作线程 id=0xa7c）
+[17:18:20] 用户「ye」登录
+[17:18:34] 「ye」说：哈喽
+[19:40:10] 服务器界面已就绪，等待启动…日志同步写入 server.log
+[19:40:12] 服务器已启动，监听端口 8888（0.0.0.0）
+[19:40:15] 新的用户连接上了
+[19:40:15] 连接来自：::ffff:127.0.0.1:57158（工作线程 id=0x9d0）
+[19:40:15] JSON received {
+    "text": "linye",
+    "type": "login"
+}
+
+[19:40:15] Sending to linye - {"text":"linye","type":"loginok"}
+[19:40:15] 用户「linye」登录
+[19:40:15] broadcast received
+[19:40:15] broadcast received
+[19:40:15] Sending to linye - {"type":"userlist","userlist":["linye"]}
+[19:40:23] JSON received {
+    "sender": "linye",
+    "text": "你好",
+    "type": "message"
+}
+
+[19:40:23] 「linye」说：你好
+[19:40:23] broadcast received
+[19:40:28] JSON received {
+    "sender": "linye",
+    "type": "quit"
+}
+
+[19:40:28] 用户主动退出：linye
+[19:40:28] 客户端 0x9d0 报文异常，已忽略：网络错误：The remote host closed the connection
+[19:40:28] 客户端断开（::ffff:127.0.0.1:57158）（linye）
+[19:40:28] broadcast received
+[19:40:28] broadcast received
+[19:40:28] 当前在线 0 人
+[19:40:35] 新的用户连接上了
+[19:40:35] 连接来自：::ffff:127.0.0.1:57181（工作线程 id=0x9dc）
+[19:40:35] JSON received {
+    "text": "王五",
+    "type": "login"
+}
+
+[19:40:35] Sending to 王五 - {"text":"王五","type":"loginok"}
+[19:40:35] 用户「王五」登录
+[19:40:35] broadcast received
+[19:40:35] broadcast received
+[19:40:35] Sending to 王五 - {"type":"userlist","userlist":["王五"]}
+[19:40:53] JSON received {
+    "sender": "王五",
+    "text": "哈喽",
+    "type": "message"
+}
+
+[19:40:53] 「王五」说：哈喽
+[19:40:53] broadcast received
+[19:46:01] 客户端 0x9dc 报文异常，已忽略：网络错误：The remote host closed the connection
+[19:46:01] 客户端断开（::ffff:127.0.0.1:57181）（王五）
+[19:46:01] broadcast received
+[19:46:01] broadcast received
+[19:46:01] 当前在线 0 人
+[19:46:05] 服务器已停止，所有客户端连接已断开，工作线程已回收
+[19:56:54] 服务器界面已就绪，等待启动…日志同步写入 server.log
+[19:56:56] 服务器已启动，监听端口 8888（0.0.0.0）
+[19:57:08] 新的用户连接上了
+[19:57:08] 连接来自：::ffff:127.0.0.1:60597（工作线程 id=0x9c4）
+[19:57:08] JSON received {
+    "text": "linye",
+    "type": "login"
+}
+
+[19:57:08] Sending to linye - {"text":"linye","type":"loginok"}
+[19:57:08] 用户「linye」登录
+[19:57:08] broadcast received
+[19:57:08] broadcast received
+[19:57:08] Sending to linye - {"type":"userlist","userlist":["linye"]}
+[19:57:13] JSON received {
+    "sender": "linye",
+    "text": "你好",
+    "type": "message"
+}
+
+[19:57:13] 「linye」说：你好
+[19:57:13] broadcast received
+[19:57:25] JSON received {
+    "sender": "linye",
+    "text": "今天没有下雨",
+    "type": "message"
+}
+
+[19:57:25] 「linye」说：今天没有下雨
+[19:57:25] broadcast received
+[19:57:28] JSON received {
+    "sender": "linye",
+    "type": "quit"
+}
+
+[19:57:28] 用户主动退出：linye
+[19:57:28] 客户端 0x9c4 报文异常，已忽略：网络错误：The remote host closed the connection
+[19:57:28] 客户端断开（::ffff:127.0.0.1:60597）（linye）
+[19:57:28] broadcast received
+[19:57:28] broadcast received
+[19:57:28] 当前在线 0 人
+[19:57:35] 新的用户连接上了
+[19:57:35] 连接来自：::ffff:127.0.0.1:60629（工作线程 id=0xa28）
+[19:57:35] JSON received {
+    "text": "王五",
+    "type": "login"
+}
+
+[19:57:35] Sending to 王五 - {"text":"王五","type":"loginok"}
+[19:57:35] 用户「王五」登录
+[19:57:35] broadcast received
+[19:57:35] broadcast received
+[19:57:35] Sending to 王五 - {"type":"userlist","userlist":["王五"]}
+[19:58:19] JSON received {
+    "sender": "王五",
+    "text": "今天天气不错",
+    "type": "message"
+}
+
+[19:58:19] 「王五」说：今天天气不错
+[19:58:19] broadcast received
+[19:58:26] JSON received {
+    "sender": "王五",
+    "text": "挺好的",
+    "type": "message"
+}
+
+[19:58:26] 「王五」说：挺好的
+[19:58:26] broadcast received
+[19:58:33] 新的用户连接上了
+[19:58:33] 连接来自：::ffff:127.0.0.1:60770（工作线程 id=0xa38）
+[19:58:33] JSON received {
+    "text": "linye",
+    "type": "login"
+}
+
+[19:58:33] Sending to linye - {"text":"linye","type":"loginok"}
+[19:58:33] 用户「linye」登录
+[19:58:33] broadcast received
+[19:58:33] Sending to 王五 - {"type":"newuser","username":"linye"}
+[19:58:33] broadcast received
+[19:58:33] Sending to linye - {"type":"userlist","userlist":["linye","王五"]}
+[19:58:33] Sending to 王五 - {"type":"userlist","userlist":["linye","王五"]}
+[19:58:47] JSON received {
+    "sender": "linye",
+    "text": "怎么样",
+    "type": "message"
+}
+
+[19:58:47] 「linye」说：怎么样
+[19:58:47] broadcast received
+[19:58:47] Sending to 王五 - {"sender":"linye","text":"怎么样","type":"message"}
+[19:58:56] JSON received {
+    "sender": "王五",
+    "text": "OK的",
+    "type": "message"
+}
+
+[19:58:56] 「王五」说：OK的
+[19:58:56] broadcast received
+[19:58:56] Sending to linye - {"sender":"王五","text":"OK的","type":"message"}
+[19:59:01] 客户端 0xa38 报文异常，已忽略：网络错误：The remote host closed the connection
+[19:59:01] 客户端断开（::ffff:127.0.0.1:60770）（linye）
+[19:59:01] broadcast received
+[19:59:01] Sending to 王五 - {"type":"offline","username":"linye"}
+[19:59:01] broadcast received
+[19:59:01] Sending to 王五 - {"type":"userlist","userlist":["王五"]}
+[19:59:01] 当前在线 1 人
+[19:59:03] 客户端 0xa28 报文异常，已忽略：网络错误：The remote host closed the connection
+[19:59:03] 客户端断开（::ffff:127.0.0.1:60629）（王五）
+[19:59:03] broadcast received
+[19:59:03] broadcast received
+[19:59:03] 当前在线 0 人
+[20:00:22] 服务器已停止，所有客户端连接已断开，工作线程已回收

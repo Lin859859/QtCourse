@@ -1,0 +1,57 @@
+[19:46:38] 服务器界面已就绪，等待启动…日志同步写入 server.log
+[19:46:39] 服务器已启动，监听端口 8888（0.0.0.0）
+[19:46:40] 新的用户连接上了
+[19:46:40] 连接来自：::ffff:127.0.0.1:57643（工作线程 id=0x9ec）
+[19:46:40] JSON received {
+    "text": "linye",
+    "type": "login"
+}
+
+[19:46:40] Sending to linye - {"text":"linye","type":"loginok"}
+[19:46:40] 用户「linye」登录
+[19:46:40] broadcast received
+[19:46:40] broadcast received
+[19:46:40] Sending to linye - {"type":"userlist","userlist":["linye"]}
+[19:46:44] 新的用户连接上了
+[19:46:44] 连接来自：::ffff:127.0.0.1:57652（工作线程 id=0xa5c）
+[19:46:44] JSON received {
+    "text": "王五",
+    "type": "login"
+}
+
+[19:46:44] Sending to 王五 - {"text":"王五","type":"loginok"}
+[19:46:44] 用户「王五」登录
+[19:46:44] broadcast received
+[19:46:44] Sending to linye - {"type":"newuser","username":"王五"}
+[19:46:44] broadcast received
+[19:46:44] Sending to 王五 - {"type":"userlist","userlist":["linye","王五"]}
+[19:46:44] Sending to linye - {"type":"userlist","userlist":["linye","王五"]}
+[19:46:48] 新的用户连接上了
+[19:46:48] 连接来自：::ffff:127.0.0.1:57660（工作线程 id=0xa98）
+[19:46:48] JSON received {
+    "sender": "linye",
+    "text": "你好",
+    "type": "message"
+}
+
+[19:46:48] 「linye」说：你好
+[19:46:48] broadcast received
+[19:46:48] Sending to 王五 - {"sender":"linye","text":"你好","type":"message"}
+[19:46:48] Sending to linye - {"sender":"linye","text":"你好","type":"message"}
+[19:46:49] JSON received {
+    "sender": "王五",
+    "text": "哈喽",
+    "type": "message"
+}
+
+[19:46:49] 「王五」说：哈喽
+[19:46:49] broadcast received
+[19:46:49] Sending to 王五 - {"sender":"王五","text":"哈喽","type":"message"}
+[19:46:49] Sending to linye - {"sender":"王五","text":"哈喽","type":"message"}
+[19:48:19] 客户端 0xa98 报文异常，已忽略：网络错误：The remote host closed the connection
+[19:48:19] 客户端断开（::ffff:127.0.0.1:57660）
+[19:48:19] broadcast received
+[19:48:19] Sending to 王五 - {"type":"userlist","userlist":["linye","王五"]}
+[19:48:19] Sending to linye - {"type":"userlist","userlist":["linye","王五"]}
+[19:48:19] 当前在线 2 人
+[19:50:47] 客户端 0xa5c 报文异常，已忽略：网络错误：The remote host closed the connection
